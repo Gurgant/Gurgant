@@ -12,7 +12,7 @@ product live on Vercel — and I keep running and evolving it. Funnel optimizati
 > Azure), plus freelance client projects since 2017.
 
 ### Stack
-- **Languages:** C#, TypeScript, Java, JavaScript, SQL, Python, C
+- **Languages:** C#, Java, TypeScript, JavaScript, SQL, Python, C
 - **Frontend:** React, Next.js, Blazor, Redux, Tailwind, Fluent UI, Angular
 - **Backend:** .NET/ASP.NET Core, EF Core, Spring Boot, JPA/Hibernate, REST APIs, Maven, Gradle
 - **Databases:** SQL Server, PostgreSQL, MySQL
